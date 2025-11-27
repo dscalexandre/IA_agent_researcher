@@ -1,0 +1,17 @@
+# Dependências do Projeto:
+# Core Framework para Agentes
+phidata==2.7.10 
+
+# Modelo de Linguagem (Groq)
+groq==0.16.0 
+
+# Ferramenta de Pesquisa (DuckDuckGo)
+duckduckgo-search==7.3.0
+
+# Gerenciamento de Variáveis de Ambiente (.env)
+python-dotenv==1.0.1 
+
+# Dependências essenciais do Phi-3 e ferramentas
+requests
+typing-extensions
+pydantic
